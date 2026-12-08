@@ -1,0 +1,13 @@
+{
+  "name": "avengers-app",
+  "version": "1.0.0",
+  "description": "Kubernetes 3-tier Node.js application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
